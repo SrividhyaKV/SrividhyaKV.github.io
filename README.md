@@ -2,6 +2,6 @@
 
 Product Manager at ThoughtClan Technologies, Bangalore. 12+ years across business analysis, QA, and product, mostly in manufacturing, retail, and e-commerce.
 
-- Portfolio: https://srividhyakv.github.io/SrividhyaKV/
+- Portfolio: https://srividhyakv.github.io
 - LinkedIn: https://www.linkedin.com/in/srividhyakv/
 - Email: harnivenkat@gmail.com
